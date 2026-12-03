@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "entries": [
+    {
+      "date": "2026-12-04",
+      "title": "H100 임대료 지수 12월 3일 3.21달러, B200 장기계약 할인폭 18.1%로 커져",
+      "body": "Silicon Data의 비하이퍼스케일러 H100 지수(SDH100RT)는 12월 3일 시간당 3.21달러로 11월 10일(3.06달러)보다 4.9% 높다. 같은 회사 11월 26일 글에 따르면 B200 현물 지수는 11월 24일 6.94달러로 5월 29일(5.41달러)보다 28.2% 올랐다. 같은 날 B200 24개월 계약 값은 5.68달러로, 현물 대비 할인폭이 5월 29일 7.9%에서 18.1%로 커졌다. H100의 24개월 할인폭은 12.7%에서 11.8%로 비슷했다.",
+      "sites": [
+        "hyperscaler",
+        "capex"
+      ],
+      "sources": [
+        {
+          "title": "Silicon Data, H100 Rental Price Index (SDH100RT, 2026-12-03 기준)",
+          "url": "https://www.silicondata.com/products/silicon-index/h100"
+        },
+        {
+          "title": "Silicon Data, B200 and H100 GPU Rental Curves Agree With the Credit Squeeze Argument (2026-11-26)",
+          "url": "https://www.silicondata.com/blog/gpu-rental-curves-credit-squeeze-b200-h100"
+        }
+      ],
+      "decision": false
+    },
     {
       "date": "2026-11-24",
       "title": "알파벳, 캐나다달러 회사채 60억 달러(C$) 발행",
