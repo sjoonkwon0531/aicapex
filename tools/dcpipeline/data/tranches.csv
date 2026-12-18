@@ -1,5 +1,5 @@
 state,stage,gw_low,gw_high,base_year,attrition_low,attrition_high,basis
-TX,S1,1.0,5.3,2026.9,0.0,0.02,"ERCOT approved-to-energize minus observed: 4.7 GW (Jan) to 5.3 GW (Sep 2026); approved total flat at 9,456 MW Jul-Sep; part is ramp not idle shells"
+TX,S1,1.0,4.3,2026.9,0.0,0.02,"ERCOT approved-to-energize minus observed: 5.3 GW (Sep) to 4.3 GW (Oct 2026; observed 5,115 of 9,456 MW); ramp-up visible. https://www.ercot.com/files/docs/2026/11/17/ERCOT-Monthly-Operational-Overview-October-2026.pdf"
 TX,S2,9.5,15.0,2027.8,0.02,0.05,BNEF ERCOT DC additions through 2030 (9.45 GW) to midpoint toward DCMap 30.2
 TX,S3,10.0,22.0,2028.8,0.05,0.15,ERCOT Section 9.5 loads (22 GW) net of S2
 TX,S4,15.0,30.0,2030.0,0.2,0.4,deliverable share: officials' ~65 GW by 2032 minus S1-S3

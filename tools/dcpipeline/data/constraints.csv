@@ -1,9 +1,9 @@
 state,stage,constraint,p_active,delay_low,delay_high,evidence,url
-TX,S1,interconnect,0.8,6,18,"observed large load flat ~4.0-4.4 GW Jan-Sep 2026 while approved backlog grew to 5.3 GW; new energization only after IROL mitigation plans (3,200 MW load-loss limit)",https://www.ercot.com/files/docs/2026/09/07/9-System-Operations-Update.pdf
-TX,S2,politics,0.7,3,12,TCEQ pause on air and stormwater permits (ordered 2026-09-21),https://www.texastribune.org/2026/10/20/data-center-permits-tceq-abbott-texas-pause/
+TX,S1,interconnect,0.6,6,18,"observed large load 4.0-4.4 GW Jan-Sep then 5.1 GW Oct 2026 (approved flat 9,456 MW); new energization only after IROL mitigation plans (3,200 MW load-loss limit)",https://www.ercot.com/files/docs/2026/11/17/ERCOT-Monthly-Operational-Overview-October-2026.pdf
+TX,S2,politics,0.3,0,6,TCEQ permit pause lifted 2026-11-13/16; residual risk: Hinojosa permit moratorium after 2027-01-19,https://www.texastribune.org/2026/11/17/tceq-environmental-data-center-permits-resume/
 TX,S2,generation,0.4,3,12,on-site gas share ~80% of near-term power; turbine slots into 2029-30,https://www.power-eng.com/gas/turbines/data-centers-drive-record-surge-in-ge-vernova-power-equipment-orders-as-turbine-slots-tighten-through-2030/
 TX,S2,equipment,0.5,0,6,transformer and switchgear lead times,https://www.ajot.com/news/us-power-companies-scramble-to-secure-equipment-as-surging-data-center-demand-strains-supplies
-TX,S3,politics,0.8,6,18,Abbott audit 2026-08-03 gates approval and Batch Zero; Hinojosa approval moratorium proposal (from 2027-01-19),https://www.gibsondunn.com/what-governor-abbotts-data-center-audit-directive-means-for-ercot-and-the-batch-zero-study-process/
+TX,S3,politics,0.8,6,18,"Abbott audit 2026-08-03 gates approval and Batch Zero; Hinojosa approval moratorium proposal (from 2027-01-19); Batch Zero verification 2026-12-10: 344 loads 180 GW qualified, 18 (11.2 GW) disqualified; DC energization approvals still paused",https://www.gibsondunn.com/what-governor-abbotts-data-center-audit-directive-means-for-ercot-and-the-batch-zero-study-process/
 TX,S3,interconnect,0.6,6,24,Batch Zero allocates MW by year 2028-2032; study deadline TBD,https://www.ercot.com/files/docs/2026/09/11/14-Batch-Zero-Update.pdf
 TX,S3,generation,0.5,0,12,gas turbine and BTM permit coupling,https://www.texastribune.org/2026/10/20/data-center-permits-tceq-abbott-texas-pause/
 TX,S3,water,0.2,0,6,mandatory water survey; TWDB penalties (2026-09-14),https://www.texastribune.org/2026/10/20/data-center-permits-tceq-abbott-texas-pause/
